@@ -17,16 +17,17 @@ An official archive of the original **Authenticode-signed installers** for class
 | **XP TCP/IP Repair** | 2.2 | Windows XP – 8 | GUI network troubleshooting utility that resets corrupted TCP/IP stacks and Winsock/LSP entries to restore internet connectivity. | [xptcprep.exe](https://github.com/2civics/WareSoft-Software-Archive/releases/download/v1.0-archive/xptcprep.exe) |
 | **Registry Smoker** | 1.7 | Windows | Registry scanner and cleaner designed to locate and remove invalid or orphaned entries from the Windows Registry. | [regsm.exe](https://github.com/2civics/WareSoft-Software-Archive/releases/download/v1.0-archive/regsm.exe) |
 | **Bad Shortcut Killer** | 2.0 | Windows XP – 10 | Start Menu and Desktop cleanup utility that scans for and removes broken or dead shortcuts. | [bshkill.exe](https://github.com/2civics/WareSoft-Software-Archive/releases/download/v1.0-archive/bshkill.exe) |
-| **Superfast Shutdown** | 1.0 | Windows | One-click, zero-delay utility built to power off Windows immediately without shutdown confirmation prompts. | [superfast.exe](https://github.com/2civics/WareSoft-Software-Archive/releases/download/v1.0-archive/superfast.exe) |
 | **WareSoft Sudoku** | 1.0 | Windows | Classic desktop Sudoku puzzle game featuring over a million 9x9 puzzles and solve-time tracking. | [sudoku_setup.exe](https://github.com/2civics/WareSoft-Software-Archive/releases/download/v1.0-archive/sudoku_setup.exe) |
 
 ## TV & Press Archive
 
 * **TechTV — *Call for Help* (2003):** Leo Laporte and Roger Chang featured **XP Smoker** as the *Free File of the Day*, walking through its Windows XP registry, L2 cache, and Internet Explorer tweaks on air. [Watch the segment cued to 4:20](https://www.youtube.com/embed/sJZBk-yO87M?start=260)
 
-## Antivirus False-Positive Note (`Superfast Shutdown`)
+## Antivirus False-Positive Note (\Superfast Shutdown)
 
-Modern antivirus engines frequently flag `superfast.exe` (**Superfast Shutdown**) with heuristic warnings. Because it invokes the native Windows NT kernel API (`NtShutdownSystem` in `ntdll.dll`) directly to bypass standard application shutdown timeouts, security scanners treat that low-level call pattern as suspicious behavior. Verify the original WareSoft Software digital signature and SHA-256 hash before running, and only use these legacy system utilities on matching Windows versions or virtual machines.
+Previous releases included \superfast.exe\ (**Superfast Shutdown**), a legacy utility that invokes the native Windows NT kernel API (\NtShutdownSystem\ in \ntdll.dll) directly to bypass standard application shutdown timeouts. Because this low-level behavior frequently triggers heuristic antivirus detections, the executable was removed from this repository to avoid false-positive reports and potential issues with GitHub hosting, distribution, and security scanning.
+
+Historical versions may still contain the executable; if using an archived release, verify the SHA-256 hash against a trusted source before running, and only use these legacy system utilities on supported Windows versions or within virtual machines.
 
 ## License & Attribution
 
