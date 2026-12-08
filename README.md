@@ -20,6 +20,10 @@ An official archive of the original **Authenticode-signed installers** for class
 | **Superfast Shutdown** | 1.0 | Windows | One-click, zero-delay utility built to power off Windows immediately without shutdown confirmation prompts. | [superfast.exe](https://github.com/2civics/WareSoft-Software-Archive/releases/download/v1.0-archive/superfast.exe) |
 | **WareSoft Sudoku** | 1.0 | Windows | Classic desktop Sudoku puzzle game featuring over a million 9x9 puzzles and solve-time tracking. | [sudoku_setup.exe](https://github.com/2civics/WareSoft-Software-Archive/releases/download/v1.0-archive/sudoku_setup.exe) |
 
+## TV & Press Archive
+
+* **TechTV — *Call for Help* (2003):** Leo Laporte and Roger Chang featured **XP Smoker** as the *Free File of the Day*, walking through its Windows XP registry, L2 cache, and Internet Explorer tweaks on air. [Watch the segment cued to 4:20](https://www.youtube.com/embed/sJZBk-yO87M?start=260)
+
 ## Antivirus False-Positive Note (`Superfast Shutdown`)
 
 Modern antivirus engines frequently flag `superfast.exe` (**Superfast Shutdown**) with heuristic warnings. Because it invokes the native Windows NT kernel API (`NtShutdownSystem` in `ntdll.dll`) directly to bypass standard application shutdown timeouts, security scanners treat that low-level call pattern as suspicious behavior. Verify the original WareSoft Software digital signature and SHA-256 hash before running, and only use these legacy system utilities on matching Windows versions or virtual machines.
