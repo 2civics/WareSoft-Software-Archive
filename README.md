@@ -31,22 +31,18 @@ Historical versions may still contain the executable; if using an archived relea
 
 ## Download the Archive
 
-### Using Git (Recommended)
-```powershell
-git clone https://github.com/2civics/WareSoft-Software-Archive.git
-cd WareSoft-Software-Archive
-```
-
 ### Quick Download via PowerShell (No Git Required)
 ```powershell
-Invoke-WebRequest -Uri "https://github.com/2civics/WareSoft-Software-Archive/archive/refs/heads/main.zip" -OutFile "WareSoft-Software-Archive.zip"
-Expand-Archive -Path "WareSoft-Software-Archive.zip" -DestinationPath "." -Force
-Remove-Item "WareSoft-Software-Archive.zip"
+$release = Invoke-RestMethod -Uri "https://api.github.com/repos/2civics/WareSoft-Software-Archive/releases/tags/v1.0-archive"
+New-Item -ItemType Directory -Path ".\WareSoft-v1.0-archive" -Force | Out-Null
+foreach ($asset in $release.assets) {
+    Invoke-WebRequest -Uri $asset.browser_download_url -OutFile ".\WareSoft-v1.0-archive\$($asset.name)"
+}
 ```
 
 ### Using GitHub CLI
 ```powershell
-gh repo clone 2civics/WareSoft-Software-Archive
+gh release download v1.0-archive --repo 2civics/WareSoft-Software-Archive --dir .\WareSoft-v1.0-archive
 ```
 
 ## License & Attribution
