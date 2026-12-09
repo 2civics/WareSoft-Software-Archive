@@ -33,13 +33,13 @@ Historical versions may still contain the executable; if using an archived relea
 
 ### Using Git (Recommended)
 ```powershell
-git clone [https://github.com/2civics/WareSoft-Software-Archive.git](https://github.com/2civics/WareSoft-Software-Archive.git)
+git clone https://github.com/2civics/WareSoft-Software-Archive.git
 cd WareSoft-Software-Archive
 ```
 
 ### Quick Download via PowerShell (No Git Required)
 ```powershell
-Invoke-WebRequest -Uri "[https://github.com/2civics/WareSoft-Software-Archive/archive/refs/heads/main.zip](https://github.com/2civics/WareSoft-Software-Archive/archive/refs/heads/main.zip)" -OutFile "WareSoft-Software-Archive.zip"
+Invoke-WebRequest -Uri "https://github.com/2civics/WareSoft-Software-Archive/archive/refs/heads/main.zip" -OutFile "WareSoft-Software-Archive.zip"
 Expand-Archive -Path "WareSoft-Software-Archive.zip" -DestinationPath "." -Force
 Remove-Item "WareSoft-Software-Archive.zip"
 ```
