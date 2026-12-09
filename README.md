@@ -29,6 +29,26 @@ Previous releases included superfast.exe (**Superfast Shutdown**), a legacy util
 
 Historical versions may still contain the executable; if using an archived release, verify the SHA-256 hash against a trusted source before running, and only use these legacy system utilities on supported Windows versions or within virtual machines.
 
+## Download the Archive
+
+### Using Git (Recommended)
+```powershell
+git clone [https://github.com/2civics/WareSoft-Software-Archive.git](https://github.com/2civics/WareSoft-Software-Archive.git)
+cd WareSoft-Software-Archive
+```
+
+### Quick Download via PowerShell (No Git Required)
+```powershell
+Invoke-WebRequest -Uri "[https://github.com/2civics/WareSoft-Software-Archive/archive/refs/heads/main.zip](https://github.com/2civics/WareSoft-Software-Archive/archive/refs/heads/main.zip)" -OutFile "WareSoft-Software-Archive.zip"
+Expand-Archive -Path "WareSoft-Software-Archive.zip" -DestinationPath "." -Force
+Remove-Item "WareSoft-Software-Archive.zip"
+```
+
+### Using GitHub CLI
+```powershell
+gh repo clone 2civics/WareSoft-Software-Archive
+```
+
 ## License & Attribution
 
 Original freeware/archived binaries © Danny Wareham (WareSoft Software). Preserved for historical and archival reference.
