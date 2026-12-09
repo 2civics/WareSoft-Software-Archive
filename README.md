@@ -25,7 +25,7 @@ An official archive of the original **Authenticode-signed installers** for class
 
 ## Antivirus False-Positive Note (\Superfast Shutdown)
 
-Previous releases included \superfast.exe\ (**Superfast Shutdown**), a legacy utility that invokes the native Windows NT kernel API (\NtShutdownSystem\ in \ntdll.dll) directly to bypass standard application shutdown timeouts. Because this low-level behavior frequently triggers heuristic antivirus detections, the executable was removed from this repository to avoid false-positive reports and potential issues with GitHub hosting, distribution, and security scanning.
+Previous releases included superfast.exe (**Superfast Shutdown**), a legacy utility that invokes the native Windows NT kernel API (**NtShutdownSystem** in **ntdll.dll**) directly to bypass standard application shutdown timeouts. Because this low-level behavior frequently triggers heuristic antivirus detections, the executable was removed from this repository to avoid false-positive reports and potential issues with GitHub hosting, distribution, and security scanning.
 
 Historical versions may still contain the executable; if using an archived release, verify the SHA-256 hash against a trusted source before running, and only use these legacy system utilities on supported Windows versions or within virtual machines.
 
